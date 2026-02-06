@@ -1,0 +1,18 @@
+# Build outputs
+*.o
+*.exe
+dflow_calc
+
+# IDE files
+.vscode/
+cmake-build-debug/
+CMakeFiles/
+CMakeCache.txt
+
+# macOS
+__MACOSX/
+.DS_Store
+
+# Test results
+results/
+rand_results/
